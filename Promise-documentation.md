@@ -1,6 +1,4 @@
 
-# Documentation
-
 There are two different connection implementation: one, the default, uses Promise and the other uses Callback, allowing for compatibility with the mysql and mysql2 API's.  
 
 The documentation provided on this page is the promise API (default).  
